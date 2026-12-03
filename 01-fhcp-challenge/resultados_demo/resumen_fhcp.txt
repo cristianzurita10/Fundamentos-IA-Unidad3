@@ -1,0 +1,7 @@
+Instancia: ciclo12.hcp
+Semilla: 42
+Iteraciones realizadas: 4874
+Aristas ausentes iniciales: 9
+Aristas ausentes finales: 0
+Ciclo hamiltoniano encontrado: sí
+Recorrido: 4 → 12 → 8 → 2 → 10 → 5 → 3 → 9 → 6 → 11 → 1 → 7 → 4

@@ -1,0 +1,7 @@
+numpy>=1.26,<3
+matplotlib>=3.8,<4
+pandas>=2.2,<4
+scikit-learn>=1.5,<2
+beautifulsoup4>=4.12,<5
+cloudscraper>=1.2.71,<2
+pytest>=8,<10

@@ -1,0 +1,3 @@
+modelo,profundidad_elegida,accuracy_prueba,f1_macro_prueba
+Árbol de decisión,3,0.9555555555555556,0.9564691338541257
+Random Forest,2,0.9555555555555556,0.9563061353573689

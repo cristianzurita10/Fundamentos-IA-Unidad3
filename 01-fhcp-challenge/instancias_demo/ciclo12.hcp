@@ -1,0 +1,26 @@
+NAME: ciclo12
+TYPE: HCP
+COMMENT: Instancia didactica original de 12 vertices, con ciclo plantado y cuerdas.
+DIMENSION: 12
+EDGE_DATA_FORMAT: EDGE_LIST
+EDGE_DATA_SECTION
+1 7
+7 4
+4 10
+10 2
+2 8
+8 12
+12 5
+5 3
+3 9
+9 6
+6 11
+11 1
+1 4
+2 6
+4 12
+5 10
+7 9
+8 11
+-1
+EOF

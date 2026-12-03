@@ -1,0 +1,4 @@
+distancia,k,p,accuracy,f1_macro,real_0_pred_0,real_0_pred_1,real_1_pred_0,real_1_pred_1
+euclidiana,7,2,0.9055555555555556,0.9055293136982495,83,7,10,80
+manhattan,7,1,0.9,0.8999505928853755,83,7,11,79
+minkowski,7,3,0.9,0.8999876527966415,82,8,10,80
